@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://medirdesdeelaire.github.io/sitemap.xml
